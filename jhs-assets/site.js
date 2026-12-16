@@ -1,4 +1,27 @@
-const $ = (s) => document.querySelector(s),
+/* Redirect old portfolio URLs to the new website */
+(() => {
+  const oldHost = "jayedhasan2001-eng.github.io";
+  const oldPath = "/jayedhasan.github.io/";
+  const newWebsite = "https://jayedhasansourov.github.io/";
+
+  if (
+    window.location.hostname === oldHost &&
+    window.location.pathname.startsWith(oldPath)
+  ) {
+    let page = window.location.pathname.slice(oldPath.length);
+
+    if (page === "index.html") {
+      page = "";
+    }
+
+    window.location.replace(
+      newWebsite +
+        page +
+        window.location.search +
+        window.location.hash
+    );
+  }
+})();const $ = (s) => document.querySelector(s),
   $$ = (s) => Array.from(document.querySelectorAll(s));
 const oldPages = new Set([
   "about",
