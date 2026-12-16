@@ -1963,3 +1963,22 @@ html {
     padding: 10px;
   }
 }
+/* SGA project button spacing */
+#sga-website > .btn {
+  margin-right: 24px;
+  margin-bottom: 12px;
+}
+
+#sga-website > .textlink {
+  margin-top: 0;
+  margin-bottom: 12px;
+  vertical-align: middle;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  #sga-website > .btn,
+  #sga-website > .textlink {
+    margin-right: 16px;
+  }
+}
